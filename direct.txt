@@ -19,8 +19,6 @@ payload:
   - DOMAIN,assets1.xboxlive.com
   - DOMAIN,xvcf1.xboxlive.com
   - DOMAIN,xvcf2.xboxlive.com
-  - DOMAIN,assets1.xboxlive.com
-  - DOMAIN,assets2.xboxlive.com
   - DOMAIN-SUFFIX,wows-coral.com
   - DOMAIN-SUFFIX,wows-numbers.com
   - DOMAIN-SUFFIX,shinoaki.com
@@ -31,7 +29,7 @@ payload:
   - DOMAIN,d1.xboxlive.cn
   - DOMAIN,d2.xboxlive.cn
   - DOMAIN,dlassets.xboxlive.cn
-  - DOMAIN,dlassets2.xboxlive.cn	
+  - DOMAIN,dlassets2.xboxlive.cn
   - DOMAIN,dl.delivery.mp.microsoft.com
   - DOMAIN,tlu.dl.delivery.mp.microsoft.com
   - DOMAIN-SUFFIX,test-ipv6.com
