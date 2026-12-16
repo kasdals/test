@@ -2,16 +2,11 @@ payload:
   - DOMAIN,api.worldofwarships.eu
   - DOMAIN,vortex.korabli.su
   - DOMAIN,api.worldofwarships.asia
-
-
   - DOMAIN-SUFFIX,10jqka.com.cn
-
   - DOMAIN-SUFFIX,codebuddy.ai
   - DOMAIN-SUFFIX,nat.fzc0.cn
   - DOMAIN-SUFFIX,polanyidong.icu
-  - DOMAIN,lds.lesta.ru
   - DOMAIN-SUFFIX,dogfight360.com
-  - DOMAIN,static-lstuscs.lesta.ru
   - DOMAIN-SUFFIX,gaijin.net
   - DOMAIN,origin-a.akamaihd.net
   - DOMAIN,sunrisecontent.akamaized.net
@@ -20,6 +15,8 @@ payload:
   - DOMAIN,dl-cw-gc.wargaming.net
   - DOMAIN,dl-wows-gc.wargaming.net
   - DOMAIN,dl-wows-cdx.wargaming.net
+  - DOMAIN,lds.lesta.ru
+  - DOMAIN,static-lstuscs.lesta.ru
   - DOMAIN,dl-korabli-s3.lesta.ru
   - DOMAIN,assets2.xboxlive.com
   - DOMAIN,assets1.xboxlive.com
