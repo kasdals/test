@@ -30,8 +30,8 @@ payload:
   - DOMAIN,d2.xboxlive.cn
   - DOMAIN,dlassets.xboxlive.cn
   - DOMAIN,dlassets2.xboxlive.cn
-  - DOMAIN,dl.delivery.mp.microsoft.com
-  - DOMAIN,tlu.dl.delivery.mp.microsoft.com
+  - DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
+  - DOMAIN,resources.leigodtech.com
   - DOMAIN-SUFFIX,test-ipv6.com
   - DOMAIN-SUFFIX,capoonetwork.com
   - IP-CIDR,43.155.60.0/24
